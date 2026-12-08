@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+    <link rel="stylesheet" href="../styles.css" />
+
+    <!-- Font -->
+    <!-- Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+<body>
+   <!-- Header & Navbar -->
+  <header class="site-header" id="navbar">
+    <div class="container ">
+      <a href="/index.html"><img src="/images/logo.png"></a>
+
+      <nav class="menu">
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="navlink">
+          <li><a href="../pages/about.html">about</a></li>
+          <li class="popup-wrap">
+            <button id="menuBtn" aria-expanded="false">Work ▾</button>
+            <div id="popup" class="popup" hidden>
+              <a href="../pages/writing.html">Content</a>
+              <a href="../pages/web-design.html">Web Design</a>
+              <a href="#">Website Redesign</a>
+            </div>
+          </li>
+          <li><a href="pages/contact.html">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+    <!-- about -->
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Left column (text) -->
+      <div class="about-text">
+        <h2>About</h2>
+        <hr class="divider">
+        <p>
+          I am a localization expert who writes with design and code in mind (HTML, CSS, JavaScript).
+          Whether browsing websites, apps or any other digital products,
+          I believe content and design should complement each other for the best experiences.
+        </p>
+
+        <p>
+          I started my freelancing writing career in 2019 and
+          have worked for a variety of international companies,
+          multilingual and digital marketing agencies in and outside of Japan.
+        </p>
+
+        <p>
+          In 2023 I paused freelancing to work as an account manager at a Tokyo-based
+          social media marketing agency. The responsibilities included copywriting,
+          localization and client communication for a leading global gaming-peripheral brand.
+          I contributed content and campaign ideas. I also helped organize an in-person product launch for Japanese media.
+        </p>
+      </div>
+
+      <!-- Right column (photos) -->
+      <div class="about-photos">
+        <img class="photo photo-back" src="../images/shibuya.png" alt="Google Startup">
+        <img class="photo photo-front" src="../images/demo-day.png" alt="Demo Day">
+      </div>
+
+      <button class="gradient-btn">Get In Touch</button>
+
+    </div>
+
+      <br>
+      <h2>Education</h2>
+      <hr class="divider">
+      <h3>Web Development Bootcamp</h3>
+        <ul class="education">
+          <li>Le Wagon Tokyo</li>
+          <li>Completed Sep 2025</li>
+        </ul>
+
+  </div>
+ <!-- Services -->
+<div class="container">
+      <h2>Services</h2>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>JP-ENG Copy Adaptation</h3>
+        <p>Copy adaptation is writing copy based on the original language
+          but modifying it in a way that fits the context of the target langauge.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Web Design</h3>
+        <p>Modern responsive website.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Website Redesign</h3>
+        <p>I redesign websites with localization in mind.</p>
+      </div>
+    </div>
+</div>
+
+
+
+
+
+
+    <!-- Footer -->
+    <section class="footer orange-bg">
+      <div class="container">
+        <ul class="footer-menu">
+          <li>about</li>
+          <li>service</li>
+          <li>contact</li>
+        </ul>
+      </div>
+    </section>
+
+
+  <script src="/script.js" defer></script>
+
+</body>
+</html>

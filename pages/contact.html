@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Japan Localization Expert</title>
+
+    <!-- Font -->
+    <!-- Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <!-- Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+
+  <body>
+
+  <!-- Header & Navbar -->
+  <header class="site-header" id="navbar">
+    <div class="container ">
+      <a href="/index.html"><img src="/images/logo.png"></a>
+
+      <nav class="menu">
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="navlink">
+          <li><a href="../pages/about.html">about</a></li>
+          <li class="popup-wrap">
+            <button id="menuBtn" aria-expanded="false">Work ▾</button>
+            <div id="popup" class="popup" hidden>
+              <a href="../pages/writing.html">Content</a>
+              <a href="../pages/web-design.html">Web Design</a>
+              <a href="#">Website Redesign</a>
+            </div>
+          </li>
+          <li><a href="../pages/contact.html">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+
+    <!-- Contact form -->
+  <main class="container">
+    <form id="contactForm" novalidate>
+      <h2>Contact</h2>
+        <p>
+         Contact me and let's work together.
+        </p>
+
+    <div class="contact-form">
+      <div class="form-group">
+        <label for="first-name">First Name</label>
+        <input type="text" id="first-name" name="first-name" placeholder="First Name" required>
+        <span class="error-message" id="firstNameError"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="last-name">Last Name</label>
+        <input type="text" id="last-name" name="last-name" placeholder="Last Name" required>
+        <span class="error-message" id="lastNameError"></span>
+      </div>
+    </div>
+
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="email" required>
+        <span class="error-message" id="emailError"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="message" required></textarea>
+        <span class="error-message" id="messageError"></span>
+      </div>
+
+      <button type="submit" class="gradient-btn">Send Message</button>
+      <p id="formStatus" class="status-message"></p>
+
+    </form>
+      </main>
+
+
+
+    <!-- Footer -->
+    <section class="footer orange-bg">
+      <div class="container flex-container">
+        <a href="/index.html"><img src="/images/logo.png"></a>
+        <ul class="footer-menu">
+          <li>about</li>
+          <li>service</li>
+          <li>contact</li>
+          <li><a href="https://www.linkedin.com/in/takahom/" target="blank" rel="noreferrer"><i class="devicon-linkedin-plain icon icon-white" style="font-size: 28px"></a></i></li>
+        </ul>
+      </div>
+    </section>
+    <script src="../script.js"></script>
+  </body>
+</html>

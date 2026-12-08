@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Redesigning Project</title>
+    <link rel="stylesheet" href="../styles.css" />
+
+    <!-- Font -->
+    <!-- Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+<body>
+  <!-- Header & Navbar -->
+  <header class="site-header" id="navbar">
+    <div class="container ">
+      <a href="/index.html"><img src="/images/logo.png"></a>
+
+      <nav class="menu">
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="navlink">
+          <li><a href="../pages/about.html">about</a></li>
+          <li class="popup-wrap">
+            <button id="menuBtn" aria-expanded="false">Work ▾</button>
+            <div id="popup" class="popup" hidden>
+              <a href="../pages/writing.html">Content</a>
+              <a href="../pages/web-design.html">Web Design</a>
+              <a href="#">Website Redesign</a>
+            </div>
+          </li>
+          <li><a href="pages/contact.html">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-text vertical-stack">
+          <h1>Content</h1>
+
+          <p class="hero-description">
+            Whether writing Japanese articles from scratch or translating, content is important.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+ <!-- Services -->
+<div class="container">
+      <h2>Services</h2>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Copy Adaptation</h3>
+        <p>Copy adaptation is writing copy based on the original language
+          but modifying it in a way that fits the context of the target langauge.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Creative Translation</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis ducimus, blanditiis ex magni </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Content Writing</h3>
+        <p>Writing content from scratch in Japanese based on English briefs.</p>
+      </div>
+    </div>
+</div>
+
+    <!-- Featured Work -->
+
+    <div class="container">
+        <h2>Featured Work</h2>
+        <hr class="divider">
+      <div class="two-column-layout">
+        <img src="../images/jp-blog.png">
+        <div>
+          <h3>Artlist Blog</h3>
+          <p>Artlist is a creative platform for video and AI production,
+            where users can generate their original content using stock assets with AI generation tools under usage licenses.
+          </p>
+
+          <p>
+            In April 2024 they launched Japanese blog pages that required both translation and Japanese-language SEO.
+            I worked for them for a few years and several articles achieved top rankings in search results.
+          </p>
+        </div>
+      </div>
+
+      <div class="two-column-layout">
+        <div>
+          <h3>Osaka Expo 2025</h3>
+          <p>One of the participating countries at the Osaka Expo needed their content
+            localized into Japanese for the duration of the event: April-October, 2025.
+          </p>
+
+          <p>
+            I collaborated with a creative agency from their home country and delivered website copy,
+            social media posts, interactive video subtitles, billboard, signs on the van, etc.
+          </p>
+        </div>
+        <img src="../images/osaka_expo.png">
+      </div>
+  </div>
+
+
+
+
+
+
+
+
+    <!-- Footer -->
+    <section class="footer orange-bg">
+      <div class="container">
+        <ul class="footer-menu">
+          <li>about</li>
+          <li>service</li>
+          <li>contact</li>
+        </ul>
+      </div>
+    </section>
+
+
+  <script src="/script.js" defer></script>
+
+</body>
+</html>

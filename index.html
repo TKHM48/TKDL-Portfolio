@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Japan Localization Expert</title>
+
+  <!-- Font -->
+  <!-- Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <!-- Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!--   <header class="container"> -->
+
+  <!-- Header & Navbar -->
+  <header class="site-header" id="navbar">
+    <div class="container ">
+      <a href="/index.html"><img src="/images/logo.png"></a>
+
+      <nav class="menu">
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="navlink">
+          <li><a href="pages/about.html">about</a></li>
+          <li class="popup-wrap">
+            <button id="menuBtn" aria-expanded="false">Work ▾</button>
+            <div id="popup" class="popup" hidden>
+              <a href="/pages/writing.html">Content</a>
+              <a href="/pages/web-design.html">Web Design</a>
+              <a href="#">Website Redesign</a>
+            </div>
+          </li>
+          <li><a href="pages/contact.html">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-text vertical-stack">
+        <h1>Bridging the cultural gap at the intersection of
+          design, content and development</h1>
+
+        <p class="hero-description">
+          I am a Japanese localization copywriter who writes with design and code in mind.
+          I write copy that reads naturally in Japanese, fits the design, and keeps the process simple for designers, developers, and content teams alike.
+        </p>
+      </div>
+      <img class="hero-img" src="/images/bridging-the-gap.png" />
+    </div>
+  </section>
+
+  <!-- Content and Design-->
+  <section class="container">
+    <h2>Design and Content</h2>
+    <p>
+      Design, development, and content are often treated as separate disciplines, but they overlap more than most teams admit.
+      As a translator, I was often sent a spreadsheet by a PM with a list of headings, button labels, and image text, and asked to fill in the translations. I had no idea where any of it appeared. Without context, I could only guess.
+    </p>
+
+    <p>
+      When teams work in silos, meaning gets lost in translation,
+      and the copy may not fit the flow of the user journey. I believe the best experiences happen when design and content complement each other.
+    </p>
+  </section>
+
+
+
+  <!-- Bio -->
+  <section class="white-bg">
+    <div class="container">
+      <div class="flex-container bio">
+        <img class="profile-img" src="/images/dd-profile.png" width="250px" height="250px">
+        <div class="vertical-stack">
+          <h2>About</h2>
+          <p>My name is Takatomo. With over six years of experience as a localization specialist, I've written and translated website copy and
+            content
+            for international companies looking to grow their brands in Japan. <a href="pages/about.html">Read More</a>
+          </p>
+
+          <div class="icon-container">
+            <ul class="stack">
+              <li class="stack-item">
+                <i class="devicon-html5-plain icon" style="font-size: 36px"></i>
+                <span>HTML</span>
+              </li>
+
+              <li class="stack-item">
+                <i class="devicon-css3-plain-wordmark icon" style="font-size: 36px"></i>
+                <span>CSS</span>
+              </li>
+
+              <li class="stack-item">
+                <i class="devicon-javascript-plain icon" style="font-size: 36px"></i>
+                <span>JavaScript</span>
+              </li>
+
+              <!--
+                <li class="stack-item">
+                  <i class="devicon-react-original icon" style="font-size: 36px"></i>
+                  <span>React</span>
+                </li>
+
+                <li class="stack-item">
+                  <i class="devicon-figma-plain icon" style="font-size: 36px"></i>
+                  <span>Figma</span>
+                </li>
+                -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service -->
+  <section class="orange-bg">
+    <div class="container text-container">
+      <h2 class="h2 white">What I do</h2>
+
+        <!-- Action Buttons -->
+        <div class="skill-content">
+          <div class="button-group skill-tag">
+            <button id="btnA" class="active">Copywriting & Adaptation</button>
+            <button id="btnB">Content Strategy</button>
+            <button id="btnC">Creative Translation</button>
+            <button id="btnD">UI Design</button>
+          </div>
+          <!-- Dynamic Description Display Area -->
+
+          <p class="skill-description" id="descriptionDisplay">
+            The Japanese language has various layers of formalities and informalities
+            unlike English. Depending on the situations, you need to be formal, informal or somewhere between. Just
+            translate English texts on the CTA button and you might see a funny face on Japanese users visiting your site.
+          </p>
+        </div>
+
+    </div>
+  </section>
+
+  <!-- Bento Card -->
+<section>
+  <div class="work-wrapper">
+    <h2>Work</h2>
+
+  <div class="bento">
+        <div class="card a">
+          <a href="pages/writing.html" class="card__link">
+            <h3>Writing</h3>
+          </a>
+            <img src="images/ux_writing.png">
+            <p>Japanese content writing. English to Japanese copy adaptation. Creative translation. </p>
+        </div>
+
+        <div class="card b">
+          <a href="pages/web-design.html" class="card__link">
+            <h3>Web Design</h3>
+          </a>
+            <img src="../images/web-design.png">
+          <p>Responsive website.</p>
+        </div>
+
+        <div class="card c">
+          <a href="pages/redesign-project.html" class="card__link">
+            <h3>Website Redesign</h3>
+          </a>
+            <img src="../images/website-redesign.png">
+            <p>Coming soon...</p>
+        </div>
+        <div class="card d">
+          <h3>App</h3>
+          <img src="../images/mobile-app.png">
+          <p>Coming soon...</p>
+        </div>
+      </div>
+    </div>
+</section>
+
+
+
+
+
+  <!-- Testimonial -->
+  <section class="container">
+
+    <div class="flex-container bio">
+      <h2>Client Testimonial</h2>
+      <p>
+        Takatomo is incredibly knowledgeable of Japanese culture and all the language nuances, with a great attention to
+        detail in all the translations he creates and proofreads. His deep understanding of SEO writing was a game
+        changer for us and allowed us to achieve all our goals.If you want to succeed, you need Takatomo in your team!
+        <br><br>
+        <b><span style="color: rgb(255, 61, 0)">Sara Pereira Monteiro, SEO Sprcialist, Artlist.io</b>
+      </p>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Footer -->
+  <section class="footer orange-bg">
+    <div class="container flex-container">
+      <a href="/index.html"><img src="/images/logo.png"></a>
+      <ul class="footer-menu">
+        <li>about</li>
+        <li>service</li>
+        <li>contact</li>
+        <li><a href="https://www.linkedin.com/in/takahom/" target="blank" rel="noreferrer"><i
+              class="devicon-linkedin-plain icon icon-white" style="font-size: 28px"></a></i></li>
+      </ul>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+
+</html>
