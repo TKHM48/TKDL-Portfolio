@@ -791,6 +791,12 @@ textarea {
     color: #FF3D00;
   }
 
+  .fa-solid {
+    color: #FF3D00;
+    font-size: 2em;
+  }
+
+
 /* ==========================================================================
    Other pages: Website redesign / Work /
    ========================================================================== */
@@ -963,6 +969,7 @@ input:focus, textarea:focus {
   padding: 1.5rem;
   border: solid 0.5px var(--color-primary);
   border-radius: 12px;
+  gap: 1em;
 }
 
 input,
