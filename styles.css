@@ -107,6 +107,8 @@ p.white {
   color: white;
 }
 
+
+
 button,
 input,
 select,
@@ -774,6 +776,16 @@ textarea {
   gap: 1em;
 }
 
+.footer-menu a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-menu a:hover {
+  color: #ffd2c2;
+}
+
+
 /* ==========================================================================
    Web Design
    ========================================================================== */
@@ -837,6 +849,13 @@ textarea {
   bottom: 20%;
   right: 0;
   z-index: 2;
+}
+
+.solution {
+  border: solid 1px #FF3D00;
+  border-radius: 15px;
+  padding: 1em;
+  margin-block-end: 2em;
 }
 
 /* ==========================================================================
