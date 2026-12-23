@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Redesigning Project</title>
+    <link rel="stylesheet" href="../styles.css" />
+
+    <!-- Font -->
+    <!-- Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  </head>
+
+<body>
+  <!-- Header & Navbar -->
+  <header class="site-header" id="navbar">
+    <div class="container ">
+      <a href="/index.html"><img src="/images/logo.png"></a>
+
+      <nav class="menu">
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="navlink">
+          <li><a href="/about.html">about</a></li>
+          <li class="popup-wrap">
+            <button id="menuBtn" aria-expanded="false">Work ▾</button>
+            <div id="popup" class="popup" hidden>
+              <a href="/pages/writing.html">Content</a>
+              <a href="/pages/web-design.html">Web Design</a>
+              <a href="/pages/redesign-project.html">Website Redesign</a>
+            </div>
+          </li>
+          <li><a href="/contact.html">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-text vertical-stack">
+          <h1>Website Redesign Project</h1>
+
+          <p class="hero-description">
+            This is a website redesigning project where I aim to improve UX/UI and content.
+          </p>
+        </div>
+        <img src="../images/website-redesign.png"/>
+      </div>
+    </section>
+
+    <!-- Overview -->
+      <div class="container two-column-layout">
+          <h2>Overview</h2>
+          <div>
+            <p>Get Your Guide is an online travel agency(OTA) and a travel aggregator site,
+              lists thousands of tour packages, hotel and transportation listings by tour operators
+              from all over the world.
+            </p>
+
+            <p>
+              On this mini re-design project I take a look at the Home page of the Japanese market.
+            </p>
+          </div>
+      </div>
+
+    <!-- Problem -->
+    <div class="white-bg">
+      <div class="container two-column-layout">
+          <h2>Problem</h2>
+            <p>Here are the issues from the language and UX/UI perspectives.</p>
+      </div>
+
+      <div class="container">
+        <div class="services-grid">
+
+          <div class="service-card">
+            <h3><span class="orange-text">Language</h3>
+              <UL>
+                  <li>Literal translation that sounds robotic</li>
+                  <li>The content lacks cultural flavor</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+              <h3 class="orange-text">UX/UI</h3>
+                <UL>
+                  <li>The content is not personalized to Japanese users.</li>
+                  <li>The heading and its content don’t quite match the users’ likely expectations.</li>
+                </ul>
+            </div>
+          </div>
+      </div>
+    </div>
+
+  <!-- Audit findings -->
+  <div class="container">
+    <h2>Audit Findings And Solutions</h2>
+      <p>I will take a look at each of these issues and will see if I can improve them.</p>
+        <div>
+          <img class="img-size" src="../images/projects/get-your-guide/hero.jpg">
+
+          <h3>Robotic translation</h3>
+          <b>H1 copy 旅する価値のある体験 in the hero section</b>
+          <p>This is a literal translation of “Experiences worth traveling for” in the English page.
+            Depending on the situations, literal translations often don’t sound that bad,
+            but in this case this sounds very robotic.</p>
+
+          <b>未定 in the search box </b>
+          <p>未定 means undecided or not yet scheduled in Japanese. If you click the down arrow you will see the calendar and
+            understand what this is for,  but just looking at the text, I didn’t understand what it was for.
+          </p>
+
+          <div class="solution">
+            <div class="horizontal">
+              <i class="fa-regular fa-lightbulb"></i>
+              <h3>Solution</h3>
+            </div>
+              <p>
+                The HI copy could be something like 思い出に残る体験 or 心に残る体験, which means “Experiences that stay with you.”
+                There is no correct answer here so there are many interpretations.
+              </p>
+
+              <p>
+                For 未定, this should be 日付 or words that clearly indicate when you want to schedule your tour.
+              </p>
+            </div>
+
+
+
+
+
+          <h2>H2 heading</h2>
+          <img class = "img-size" src="../images/projects/get-your-guide/gyg-home.jpg">
+
+        <h3>The content doesn’t meet the expectation of the heading</h3>
+        <p>Whether book, web page or blog, the purpose of the heading is a summary what you can expect to see.
+          With that in mind, take a look at the heading, <span class="orange-text">“旅先でやるべきこと” (Things to do wherever you’re going)</span>.
+        </p>
+
+        <p>
+          This heading sounds like the section that shows specific activities users might be interested to see.
+          But instead, you only see the cards of cities and their pictures, which might leave users wondering,
+          “What kind of activities do they have for me?”  So, they might not even be motivated to click them to see what’s inside.
+        </p>
+
+        <p>
+          At this point they may not even have decided which country to visit but if you see a fun activity,
+          that could arouse their curiosity and trigger them to see what it is.
+
+        </p>
+
+        <div class="solution">
+          <div class="horizontal">
+              <i class="fa-regular fa-lightbulb"></i>
+              <h3>Solution</h3>
+            </div>
+            <p>
+              This section should be either about cities or activities.
+              Right now the heading sounds like it's about activities while the cards show only the images of the cities.
+              I know if you click the card, you will see activities but you don't know what they are.
+            </p>
+
+          <h3>My suggestion</h3>
+          <p>You either need to change the copy to something like
+            <span class="orange-text">“Popular countries to visit (人気の旅行先 or 海外の人気都市)”</span> or actually present the specific
+            activities and the cards with the copy such as <span class="orange-text">Popular Activities 人気のアクティビティ</span>.
+          </p>
+
+          <p>
+            One other thing that I need to mention is that you see these same cards
+            (Rome, Paris, Amsterdam, etc.) on other markets’ pages, which tells me it is not personalized to
+            each market.
+          </p>
+        </div>
+      </div>
+
+      <div>
+              <h3 class="orange-text">Navbar (Popup)</h3>
+              <img class="img-size" src="../images/projects/get-your-guide/nav.jpg">
+
+              <p>
+                In this navbar popup, I will be looking at the first two navbar links:
+              </p>
+
+              <ul>
+                <li>見どころ (Places to see)</li>
+                <li>やるべきこと(Things to do) </li>
+              </ul>
+
+              <p>
+                Please understand that this is what I see at the time of this writing. You might see different words used in future.
+              </p>
+
+              <p>
+                When you hover over the 見どころ(Places to see),
+                you see the list of regions on the left and tourist spots on the right as you can see below.
+              </p>
+
+
+            <img class = "img-size" src="../images/projects/get-your-guide/navbar-popup.jpg">
+
+
+              <p>
+                First of all, there are so many options of tourist spots and it’s very hard to focus.
+                Second of all, they are listed randomly and it’s difficult to read with so many katakanas.
+              </p>
+
+              <p>
+                What I also notice is that many of these tourist spots are not well-known.
+                So, without short descriptions, it is very difficult to tell where they are although the country names are listed.
+              </p>
+
+              <p>
+                For the second navbar menu, <span class="orange-text">“Things to do (やるべきこと)” </span>you see the exact same structure when hovered
+                over: regions on the left and tourist spots on the right listed randomly.
+              </p>
+
+            <p>
+              The only difference is that you see different tourist spots. So, as far as I am concerned, you don’t see uniqueness in how the information is presented. There is no point in creating two different links and showing the exact same pattern.
+            </p>
+
+
+          <div class="solution">
+            <div class="horizontal">
+              <i class="fa-regular fa-lightbulb"></i>
+              <h3>Solution</h3>
+            </div>
+            <p>
+              So, in order to make each link more unique and let users feel more curious,
+              I would change the structures.
+            </p>
+
+            <p>
+              For example, the first link might be about popular countries or cities.
+              You could nest cities, towns and then tourist spots.
+            </p>
+
+            <p>
+              In the second link perhaps you could focus solely on tourist spots or types of activities.
+              That way, each link serves different purposes and you can funnel users into their different preferences of countries,
+              cities or activities even though the products users will see at the end might be the same.
+            </p>
+          </div>
+
+
+          <h2>Personalization</h2>
+              <p>
+                According to the 2025 data from the JTB Tourism Research & Consulting Co. (JTB総合研究所),
+                the most popular countries Japanese tourists visited are:
+              </p>
+
+              <ol>
+                <li>South Korea</li>
+                <li>United States</li>
+                <li>Taiwan</li>
+                <li>Thailand</li>
+                <li>Vietnam</li>
+              </ol>
+
+              <p>Based on this, perhaps it is a good strategy to have a section of Asian countries
+                near the top.
+              </p>
+
+          <h2 class="orange-text">Other Suggestions</h2>
+          <h3>Literal Translation</h3>
+              <p>
+                やるべきこと, which are used in the two places below, sounds sort of like <span class="orange-text">requirement or obligation</span>, which sounds robotic.
+              </p>
+
+              <ul>
+                <li>旅先でやるべきこと (Things to do wherever you're going)</li>
+                <li>やるべきこと (Things to do)</li>
+              </ul>
+
+              <p>
+                You could say something like アクティビティ(Activity),
+                which is an expression used commonly.
+              </p>
+
+
+        <h2 class="orange-text">In Conclusion</h2>
+          <p>
+            In this small redesign project, I highlighted some of the points that could improve
+            from localization and UX/UI perspectives. I hope you found my insights useful.
+          </p>
+
+      </div>
+    </div>
+
+
+
+    <!-- Footer -->
+    <section class="footer orange-bg">
+      <div class="container">
+        <ul class="footer-menu">
+          <li>about</li>
+          <li>service</li>
+          <li>contact</li>
+        </ul>
+      </div>
+    </section>
+
+
+  <script src="/script.js" defer></script>
+
+</body>
+</html>
